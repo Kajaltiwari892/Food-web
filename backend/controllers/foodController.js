@@ -1,7 +1,7 @@
 import foodModel from "../models/foodModel.js";
 import fs from "fs";
 
-// // add food item
+//add food item
 
 const addFood = async (req, res) => {
 
@@ -38,7 +38,6 @@ const listFood = async(req,res)=>{
 }
 
 //remove food item
-
 const removeFood = async (req,res)=>{
 try {
   const food = await foodModel.findById(req.body.id);
